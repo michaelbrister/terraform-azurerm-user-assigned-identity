@@ -6,7 +6,7 @@ Place the calling root beside this module, configure AzureRM there and replace t
 
 ```hcl
 module "user_assigned_identity" {
-  source              = "../tf-module-azurerm-user-assigned-identity"
+  source              = "../terraform-azurerm-user-assigned-identity"
   workload            = "orders"
   environment         = "dev"
   resource_group_name = "rg-orders-dev-eus-01"

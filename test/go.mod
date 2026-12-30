@@ -1,4 +1,4 @@
-module github.com/michaelbrister/tf-module-azurerm-user-assigned-identity/test
+module github.com/michaelbrister/terraform-azurerm-user-assigned-identity/test
 
 go 1.26.0
 
